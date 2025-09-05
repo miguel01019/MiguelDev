@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Miguel Developer | Desarrollo Web Profesional</title>
+    <meta name="description" content="Desarrollo sitios web profesionales y aplicaciones web que impulsan tu negocio. Especialista en HTML, CSS, JavaScript y PHP">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+
+
+/* ===== Estilos Generales del Formulario ===== */
+.formulario-contacto {
+    max-width: 500px;
+    margin: 40px auto;
+    padding: 30px;
+    background: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.formulario-contacto h2 {
+    text-align: center;
+    color: #333;
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+}
+
+/* ===== Inputs y Textarea ===== */
+.form-contacto .form-grupo {
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-contacto label {
+    margin-bottom: 6px;
+    font-weight: bold;
+    color: #444;
+    font-size: 0.95rem;
+}
+
+.form-contacto input,
+.form-contacto textarea {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    outline: none;
+}
+
+/* Efecto cuando el campo tiene foco */
+.form-contacto input:focus,
+.form-contacto textarea:focus {
+    border-color: #4a90e2;
+    box-shadow: 0 0 8px rgba(74, 144, 226, 0.3);
+}
+
+/* ===== Botón ===== */
+.boton-enviar {
+    width: 100%;
+    padding: 14px;
+    background: #4a90e2;
+    color: #fff;
+    border: none;
+    border-radius: 12px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.boton-enviar:hover {
+    background: #357abd;
+    transform: scale(1.03);
+}
+
+.boton-enviar:active {
+    transform: scale(0.97);
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 600px) {
+    .formulario-contacto {
+        padding: 20px;
+        margin: 20px;
+    }
+    .formulario-contacto h2 {
+        font-size: 1.5rem;
+    }
+}
+
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="#" class="logo">
+                Miguel<span class="highlight">Dev</span>
+            </a>
+            <ul class="nav-menu">
+                <li><a href="#inicio" class="active">Inicio</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#proyectos">Proyectos</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+            <button class="nav-toggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="hero-background">
+            <div class="animated-gradient"></div>
+            <div class="particles"></div>
+        </div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="brand-badge animate-fade-in">
+                    <i class="fas fa-code badge-icon"></i>
+                    <span>Desarrollador Web Profesional</span>
+                </div>
+                
+                <h1 class="animate-fade-in">
+                    Transformo Ideas en
+                    <span class="gradient-text typing-effect">Sitios Web Profesionales</span>
+                </h1>
+
+                <p class="hero-description animate-fade-in-delay">
+                    Especialista en desarrollo web con más de 3 años de experiencia.
+                    Creo soluciones digitales modernas y efectivas para hacer crecer tu negocio online.
+                </p>
+
+                <div class="tech-stack animate-fade-in-delay">
+                    <div class="tech-item" data-tooltip="HTML5">
+                        <i class="fab fa-html5"></i>
+                    </div>
+                    <div class="tech-item" data-tooltip="CSS3">
+                        <i class="fab fa-css3-alt"></i>
+                    </div>
+                    <div class="tech-item" data-tooltip="JavaScript">
+                        <i class="fab fa-js"></i>
+                    </div>
+                    <div class="tech-item" data-tooltip="PHP">
+                        <i class="fab fa-php"></i>
+                    </div>
+                </div>
+
+                <div class="hero-cta animate-fade-in-delay-2">
+                    <a href="#servicios" class="btn btn-primary">
+                        <span>Ver mis servicios</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="#contacto" class="btn btn-outline pulse">
+                        <i class="fas fa-envelope"></i>
+                        <span>Contactar ahora</span>
+                    </a>
+                </div>
+
+            </div>
+
+            <div class="hero-visual animate-fade-in">
+                <div class="code-window">
+                    <div class="window-header">
+                        <div class="window-controls">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+                        <span class="window-title">developer.json</span>
+                    </div>
+                    <div class="window-content">
+                        <pre><code class="typing-code">
+{
+    "developer": {
+        "name": "Miguel",
+        "role": "Full Stack Developer",
+        "expertise": [
+            "Sitios Web Profesionales",
+            "E-commerce",
+            "Sistemas Web",
+            "APIs"
+        ],
+        "technologies": {
+            "frontend": ["HTML5", "CSS3", "JavaScript"],
+            "backend": ["PHP", "MySQL"],
+            "tools": ["Git", "VS Code", "Figma"]
+        }
+    }
+}
+                        </code></pre>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Servicios Section -->
+    <section id="servicios" class="servicios">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge animate-fade-in">Servicios Profesionales</span>
+                <h2 class="section-title animate-fade-in">Soluciones Web a tu Medida</h2>
+                <p class="section-subtitle animate-fade-in-delay">
+                    Desarrollo sitios web de alta calidad adaptados a tus necesidades y presupuesto
+                </p>
+            </div>
+
+            <div class="servicios-grid">
+                <!-- Sitio Web Básico -->
+                <div class="servicio-card animate-on-scroll">
+                    <div class="card-header">
+                        <div class="icon-container">
+                            <i class="fas fa-laptop-code"></i>
+                        </div>
+                        <h3>Sitio Web Profesional</h3>
+                        <div class="precio">
+                            <span class="monto">$150</span>
+                            <span class="periodo">/proyecto</span>
+                        </div>
+                    </div>
+
+                    <div class="card-features">
+                        <ul>
+                            <li><i class="fas fa-check"></i> Diseño Personalizado y Moderno</li>
+                            <li><i class="fas fa-check"></i> 100% Responsive (Mobile-First)</li>
+                            <li><i class="fas fa-check"></i> Hasta 5 Secciones</li>
+                            <li><i class="fas fa-check"></i> Formulario de Contacto</li>
+                            <li><i class="fas fa-check"></i> Optimización SEO</li>
+                            <li><i class="fas fa-check"></i> Entrega en 7 días</li>
+                        </ul>
+                    </div>
+
+                    <a href="#contacto" class="btn btn-primary full-width">
+                        <span>Solicitar Sitio Web</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Sitio Web Avanzado -->
+                <div class="servicio-card featured animate-on-scroll">
+                    <div class="card-badge">Más Solicitado</div>
+                    <div class="card-header">
+                        <div class="icon-container">
+                            <i class="fas fa-shopping-cart"></i>
+                        </div>
+                        <h3>E-commerce / Sistema Web</h3>
+                        <div class="precio">
+                            <span class="monto">Desde $300</span>
+                            <span class="periodo">/proyecto</span>
+                        </div>
+                    </div>
+
+                    <div class="card-features">
+                        <ul>
+                            <li><i class="fas fa-check"></i> Todo lo del plan básico</li>
+                            <li><i class="fas fa-check"></i> Sistema de Login</li>
+                            <li><i class="fas fa-check"></i> Carrito de Compras</li>
+                            <li><i class="fas fa-check"></i> Panel Administrativo</li>
+                            <li><i class="fas fa-check"></i> Base de Datos</li>
+                            <li><i class="fas fa-check"></i> Gestión de Productos</li>
+                            <li><i class="fas fa-check"></i> Soporte 30 días</li>
+                        </ul>
+                    </div>
+
+                    <a href="#contacto" class="btn btn-primary full-width pulse">
+                        <span>Comenzar Proyecto</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Proyectos Section -->
+    <section id="proyectos" class="proyectos">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Portafolio</span>
+                <h2 class="section-title">Proyectos Recientes</h2>
+                <p class="section-subtitle">Algunos ejemplos de mis trabajos más destacados</p>
+                <div class="proyectos-grid">
+    <div class="proyecto-card animate-on-scroll">
+        <div class="proyecto-image">
+            <img src="proyecto2.png" alt="Corporate Website">
+            <div class="proyecto-overlay">
+                <div class="proyecto-info">
+                    <h3>Tienda Online</h3>
+                    <p>E-commerce completo con sistema de factura</p>
+                    <a href="https://shinygirl.infinityfreeapp.com" class="btn btn-outline">Ver Proyecto</a>    
+                </div>
+            </div>
+        </div>
+    </div>
+    <br><br>
+    <div class="proyecto-card animate-on-scroll">
+        <div class="proyecto-image">
+            <img src="proyecto1.png" alt="Corporate Website">
+            <div class="proyecto-overlay">
+                <div class="proyecto-info">
+                    <h3>Sitio Corporativo</h3>
+                    <p>Web institucional con panel administrativo</p>
+                    <a href="https://elrincondelgranoo.vercel.app/" class="btn btn-outline">Ver Proyecto</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+            </div>
+
+            <div class="proyectos-grid">
+                <!-- Los proyectos se cargarán dinámicamente con JavaScript -->
+            </div>
+        </div>
+    </section>
+
+   <!-- Contacto Section -->
+<section id="contacto" class="contacto">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-badge">Contacto</span>
+            <h2 class="section-title">¿Listo para Empezar?</h2>
+            <p class="section-subtitle">Cuéntame sobre tu proyecto y te responderé en menos de 24 horas</p>
+        </div>
+
+   <section class="formulario-contacto">
+            <h2>Envíanos un Mensaje:</h2>
+            <form action="enviar_correo.php" method="post" class="form-contacto">
+                <div class="form-grupo">
+                    <label for="nombre">Nombre:</label>
+                    <input type="text" id="nombre" name="nombre" required>
+                </div>
+                <div class="form-grupo">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-grupo">
+                    <label for="asunto">Asunto:</label>
+                    <input type="text" id="asunto" name="asunto" required>
+                </div>
+                <div class="form-grupo">
+                    <label for="mensaje">Mensaje:</label>
+                    <textarea id="mensaje" name="mensaje" rows="7" required></textarea>
+                </div>
+                <button type="submit" class="boton-enviar">Enviar Mensaje</button>
+            </form>
+
+        </div>
+    </div>
+</section>
+
+
+    <!-- Footer -->
+    <!-- Reemplaza la sección actual del footer con este código -->
+<footer class="footer">
+    <div class="footer-top">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Información del desarrollador -->
+                <div class="footer-info">
+                    <a href="#inicio" class="footer-logo">
+                        Miguel<span class="highlight">Dev</span>
+                    </a>
+                    <p class="footer-description">
+                        Desarrollo sitios web profesionales y soluciones digitales 
+                        que ayudan a impulsar tu negocio en línea.
+                    </p>
+                    <div class="footer-social">
+            
+                        <a href="https://wa.me/+18092353484" class="social-link" title="WhatsApp">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                        <a href="#" class="social-link" title="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Enlaces rápidos -->
+                <div class="footer-links">
+                    <h3>Enlaces Rápidos</h3>
+                    <ul>
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#servicios">Servicios</a></li>
+                        <li><a href="#proyectos">Proyectos</a></li>
+                        <li><a href="#contacto">Contacto</a></li>
+                    </ul>
+                </div>
+
+                <!-- Servicios -->
+                <div class="footer-links">
+                    <h3>Servicios</h3>
+                    <ul>
+                        <li><a href="#servicios">Sitios Web</a></li>
+                        <li><a href="#servicios">E-commerce</a></li>
+                      
+                        <li><a href="#servicios">Landing Pages</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contacto -->
+                <div class="footer-contact">
+                    <h3>Contacto</h3>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>friasrodriguezmiguelivan@gmail.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+18092353484</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Republica Dominicana</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <div class="container">
+            <div class="footer-bottom-content">
+                <p class="copyright">
+                    &copy; <span id="current-year"></span> MiguelDev. Todos los derechos reservados.
+                </p>
+                <div class="footer-legal">
+                   <a href="privacidad.html">Política de Privacidad</a>
+    <a href="terminos.html">Términos y Condiciones</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/+18092353484" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
